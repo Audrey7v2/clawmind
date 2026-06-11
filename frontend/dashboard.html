@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>龙虾脑 - Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<div class="container py-4" style="max-width: 900px;">
+    <h1 class="text-center text-primary mb-2">龙虾脑</h1>
+    <p class="text-center text-muted mb-4">任务面板</p>
+
+    <!-- 统计卡片 -->
+    <div class="row g-3 mb-4">
+        <div class="col-6 col-md-3">
+            <div class="card text-center h-100">
+                <div class="card-body">
+                    <div class="text-muted small">总任务数</div>
+                    <div id="statTotal" class="fs-2 fw-bold text-primary">0</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="card text-center h-100">
+                <div class="card-body">
+                    <div class="text-muted small">成功</div>
+                    <div id="statSuccess" class="fs-2 fw-bold text-success">0</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="card text-center h-100">
+                <div class="card-body">
+                    <div class="text-muted small">失败</div>
+                    <div id="statFailed" class="fs-2 fw-bold text-danger">0</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="card text-center h-100">
+                <div class="card-body">
+                    <div class="text-muted small">平均耗时</div>
+                    <div id="statAvgTime" class="fs-2 fw-bold text-warning">0s</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 最近任务记录 -->
+    <div class="card">
+        <div class="card-header d-flex justify-content-between align-items-center">
+            <span class="fw-bold">最近 20 条任务记录</span>
+            <button class="btn btn-sm btn-outline-primary" onclick="loadData()">刷新</button>
+        </div>
+        <div class="card-body p-0">
+            <div class="table-responsive">
+                <table class="table table-hover table-sm mb-0">
+                    <thead class="table-light">
+                        <tr>
+                            <th style="width:90px">任务ID</th>
+                            <th>指令</th>
+                            <th style="width:90px">状态</th>
+                            <th style="width:80px">耗时</th>
+                            <th>错误信息</th>
+                        </tr>
+                    </thead>
+                    <tbody id="taskTable">
+                        <tr><td colspan="5" class="text-center text-muted py-4">暂无数据</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="text-center mt-3">
+        <a href="/" class="btn btn-outline-secondary btn-sm">返回首页</a>
+    </div>
+</div>
+
+<script>
+const STATUS_LABELS = {
+    pending: '待处理', understanding: '理解中', planning: '规划中',
+    executing: '执行中', success: '完成', failed: '失败'
+};
+const STATUS_BADGE = {
+    pending: 'bg-secondary', understanding: 'bg-info', planning: 'bg-info',
+    executing: 'bg-primary', success: 'bg-success', failed: 'bg-danger'
+};
+
+function loadData() {
+    fetch('/dashboard/api')
+        .then(r => r.json())
+        .then(data => {
+            document.getElementById('statTotal').textContent = data.total;
+            document.getElementById('statSuccess').textContent = data.success;
+            document.getElementById('statFailed').textContent = data.failed;
+            document.getElementById('statAvgTime').textContent = data.avg_time + 's';
+
+            const tbody = document.getElementById('taskTable');
+            if (!data.recent.length) {
+                tbody.innerHTML = '<tr><td colspan="5" class="text-center text-muted py-4">暂无数据</td></tr>';
+                return;
+            }
+            tbody.innerHTML = data.recent.map(t => {
+                const badge = STATUS_BADGE[t.status] || 'bg-secondary';
+                const label = STATUS_LABELS[t.status] || t.status;
+                const time = t.execution_time != null ? t.execution_time + 's' : '-';
+                const err = t.error_message || '';
+                return `<tr>
+                    <td><code>${t.task_id}</code></td>
+                    <td>${t.command}</td>
+                    <td><span class="badge ${badge}">${label}</span></td>
+                    <td>${time}</td>
+                    <td class="text-danger small">${err}</td>
+                </tr>`;
+            }).join('');
+        })
+        .catch(err => console.error('加载失败', err));
+}
+
+loadData();
+setInterval(loadData, 5000);
+</script>
+
+</body>
+</html>

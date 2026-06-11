@@ -1,0 +1,785 @@
+[
+  {
+    "task_id": "d7d7e81c-6696-4ab7-9015-b76a73237136",
+    "command": "搜索寻秦记并播放相关视频",
+    "start_time": "2026-06-08 20:34:37",
+    "end_time": "2026-06-08 20:34:45",
+    "execution_time": 7.42,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "fa93df70-28b2-4c1a-969f-e6e2cb4e4d51",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-08 20:34:58",
+    "end_time": "2026-06-08 20:35:05",
+    "execution_time": 7.29,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "1032e48e-413e-4628-95b7-fbeee307939f",
+    "command": "创建一个腾讯会议",
+    "start_time": "2026-06-08 20:36:14",
+    "end_time": "2026-06-08 20:36:20",
+    "execution_time": 6.03,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "dc00318e-a96b-4086-930b-0121362ecd2a",
+    "command": "加入腾讯会议，会议码420256882",
+    "start_time": "2026-06-08 20:37:21",
+    "end_time": "2026-06-08 20:37:27",
+    "execution_time": 6.11,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "2729a067-b311-4bc4-a5bf-0d535a527e74",
+    "command": "你好",
+    "start_time": "2026-06-08 20:37:54",
+    "end_time": "2026-06-08 20:38:00",
+    "execution_time": 6.02,
+    "status": "failed",
+    "error_message": "无法识别指令: 你好"
+  },
+  {
+    "task_id": "7b19f42c-faac-41db-a113-42d723718770",
+    "command": "你好",
+    "start_time": "2026-06-08 20:38:27",
+    "end_time": "2026-06-08 20:38:33",
+    "execution_time": 6.0,
+    "status": "failed",
+    "error_message": "无法识别指令: 你好"
+  },
+  {
+    "task_id": "adf29e04-9891-4b7e-b2bd-17118b80f443",
+    "command": "搜索寻秦记并播放相关视频",
+    "start_time": "2026-06-09 00:12:31",
+    "end_time": "2026-06-09 00:12:38",
+    "execution_time": 7.29,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "843874c1-04f3-4a21-bdb9-b2af486ffc7e",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 14:14:01",
+    "end_time": "2026-06-09 14:14:08",
+    "execution_time": 7.25,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "596fd15a-e7b8-4be2-8cb0-b32682262910",
+    "command": "test",
+    "start_time": "2026-06-09 14:24:28",
+    "end_time": "2026-06-09 14:24:34",
+    "execution_time": 6.01,
+    "status": "failed",
+    "error_message": "无法识别指令: test"
+  },
+  {
+    "task_id": "b8750e19-6290-4c49-9288-cc4d4fc62fa6",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 14:25:22",
+    "end_time": "2026-06-09 14:25:29",
+    "execution_time": 6.86,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "68b55c5c-9fbf-4434-ae51-8e6fa23b9a9e",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 14:31:25",
+    "end_time": "2026-06-09 14:31:33",
+    "execution_time": 7.47,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "119c7322-2814-4820-81a4-939fd64e7647",
+    "command": "创建一个腾讯会议",
+    "start_time": "2026-06-09 14:41:25",
+    "end_time": "2026-06-09 14:41:31",
+    "execution_time": 6.03,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "7109c90e-518e-4a3d-b58e-6ae7f1210e97",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 14:43:28",
+    "end_time": "2026-06-09 14:43:35",
+    "execution_time": 6.89,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "e35c1056-1060-4a42-9ab3-33eb369f80ca",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 14:49:16",
+    "end_time": "2026-06-09 14:49:23",
+    "execution_time": 7.0,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "d707d74d-0798-4a63-af6d-ffe98a91c170",
+    "command": "https://degrading-reclining-virtual.ngrok-free.dev",
+    "start_time": "2026-06-09 14:57:52",
+    "end_time": "2026-06-09 14:57:58",
+    "execution_time": 6.0,
+    "status": "failed",
+    "error_message": "无法识别指令: https://degrading-reclining-virtual.ngrok-free.dev"
+  },
+  {
+    "task_id": "8fbc6d47-09c6-42e3-ae17-953b94598056",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 15:01:01",
+    "end_time": "2026-06-09 15:01:08",
+    "execution_time": 6.88,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "f6d088b2-69ec-49f4-874b-83d89b689f3b",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 15:03:56",
+    "end_time": "2026-06-09 15:04:05",
+    "execution_time": 8.35,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "ee89a7c4-5b73-4abb-b54a-ab0849a94a83",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 15:15:57",
+    "end_time": "2026-06-09 15:16:10",
+    "execution_time": 13.22,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "b1e330dc-30bf-41fc-9e28-c24cd6220713",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 15:20:34",
+    "end_time": "2026-06-09 15:20:41",
+    "execution_time": 6.91,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "1b0fe9a1-ac3a-4af8-850a-a1c16831c2d3",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 15:36:40",
+    "end_time": "2026-06-09 15:36:47",
+    "execution_time": 7.27,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "e72fd0e6-b3b8-4dfd-bab0-0c16c80c6b4f",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 16:00:30",
+    "end_time": "2026-06-09 16:00:37",
+    "execution_time": 7.25,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "c73d8137-f0db-49fb-a13a-58ed6e0b1e40",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 17:57:11",
+    "end_time": "2026-06-09 17:57:19",
+    "execution_time": 7.28,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "29fab130-0e20-40c5-bd89-46c5a4dc3a01",
+    "command": "创建一个腾讯会议",
+    "start_time": "2026-06-09 18:34:29",
+    "end_time": "2026-06-09 18:34:35",
+    "execution_time": 6.02,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "dec9b4a9-d814-43b0-9462-4f600dd10a1d",
+    "command": "加入腾讯会议，会议码871113816",
+    "start_time": "2026-06-09 18:35:59",
+    "end_time": "2026-06-09 18:36:05",
+    "execution_time": 6.15,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "a4a191e8-2c19-4104-a8d0-7b76aebfc05c",
+    "command": "加入腾讯会议，会议码871113816",
+    "start_time": "2026-06-09 18:51:31",
+    "end_time": "2026-06-09 18:51:37",
+    "execution_time": 6.12,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "533a1929-04f5-4b45-8210-dc19d67ca522",
+    "command": "加入腾讯会议，会议码871113816",
+    "start_time": "2026-06-09 18:54:16",
+    "end_time": "2026-06-09 18:54:22",
+    "execution_time": 6.14,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "0a75a7c2-f87f-4d60-90d1-6378f62d3de5",
+    "command": "加入腾讯会议，会议码871113816",
+    "start_time": "2026-06-09 19:01:05",
+    "end_time": "2026-06-09 19:01:11",
+    "execution_time": 6.14,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "d9a2847c-54a6-49ec-ab82-409c6bf66575",
+    "command": "加入腾讯会议，会议码871113816",
+    "start_time": "2026-06-09 19:07:09",
+    "end_time": "2026-06-09 19:07:15",
+    "execution_time": 6.13,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "ec832dc9-afa9-4f8f-8fe3-ed33c71ac531",
+    "command": "创建一个腾讯会议",
+    "start_time": "2026-06-09 19:14:58",
+    "end_time": "2026-06-09 19:15:04",
+    "execution_time": 6.02,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "0b319e60-62b2-4d03-9267-9346a9240402",
+    "command": "创建一个腾讯会议",
+    "start_time": "2026-06-09 19:24:00",
+    "end_time": "2026-06-09 19:24:06",
+    "execution_time": 6.02,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "6749be6f-564f-49fd-8a94-62e728dd5947",
+    "command": "加入腾讯会议，会议码871113816",
+    "start_time": "2026-06-09 19:29:39",
+    "end_time": "2026-06-09 19:29:45",
+    "execution_time": 6.15,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "562299ff-a750-47c5-8737-6da78b1bc246",
+    "command": "创建一个腾讯会议",
+    "start_time": "2026-06-09 19:30:01",
+    "end_time": "2026-06-09 19:30:07",
+    "execution_time": 6.02,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "09236e00-f3f2-4381-b327-39fb34a91d29",
+    "command": "创建一个腾讯会议",
+    "start_time": "2026-06-09 19:31:24",
+    "end_time": "2026-06-09 19:31:30",
+    "execution_time": 6.02,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "a44bbdc9-497d-415f-b32a-443d079c08b4",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 19:36:03",
+    "end_time": "2026-06-09 19:36:10",
+    "execution_time": 7.36,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "1e71c752-9318-4fac-8806-f17b4bad341d",
+    "command": "创建一个腾讯会议",
+    "start_time": "2026-06-09 19:36:17",
+    "end_time": "2026-06-09 19:36:23",
+    "execution_time": 6.02,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "80fb88de-c4eb-4ec8-89b3-9e15d2be167b",
+    "command": "创建一个腾讯会议",
+    "start_time": "2026-06-09 19:37:44",
+    "end_time": "2026-06-09 19:37:50",
+    "execution_time": 6.03,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "80317b05-d037-4b82-9604-cc3891f4d0b0",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 19:39:39",
+    "end_time": "2026-06-09 19:39:47",
+    "execution_time": 7.26,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "f4c4381f-1a77-4a0c-bebe-753a35b4fc83",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 19:47:44",
+    "end_time": "2026-06-09 19:47:52",
+    "execution_time": 7.37,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "94745f12-dbf2-4497-aa55-9a5ca32cefc7",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 19:51:24",
+    "end_time": "2026-06-09 19:51:32",
+    "execution_time": 7.36,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "eadee928-9f27-4c1f-bd09-8af98208d00f",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 19:51:27",
+    "end_time": "2026-06-09 19:51:35",
+    "execution_time": 7.39,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "ce5ba22d-a5c0-496e-89b5-afd9988f50af",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 19:58:59",
+    "end_time": "2026-06-09 19:59:06",
+    "execution_time": 7.34,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "2684d655-04b3-44d4-abf1-04c1f38a583c",
+    "command": "创建一个腾讯会议",
+    "start_time": "2026-06-09 21:43:38",
+    "end_time": "2026-06-09 21:43:44",
+    "execution_time": 6.02,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "22267e47-e113-49aa-b234-1a62e5ba13b8",
+    "command": "加入腾讯会议，会议码871113816",
+    "start_time": "2026-06-09 21:54:59",
+    "end_time": "2026-06-09 21:55:05",
+    "execution_time": 6.13,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "edafea1a-9a8f-4098-900a-f1c0d8912202",
+    "command": "创建一个腾讯会议",
+    "start_time": "2026-06-09 21:55:14",
+    "end_time": "2026-06-09 21:55:20",
+    "execution_time": 6.02,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "a775fa6d-1f1d-47fa-936d-4509b6520813",
+    "command": "创建一个腾讯会议",
+    "start_time": "2026-06-09 21:56:29",
+    "end_time": "2026-06-09 21:56:35",
+    "execution_time": 6.03,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "6ce9d03f-67b9-4b79-975c-dcbebeef9570",
+    "command": "创建一个腾讯会议",
+    "start_time": "2026-06-09 21:57:51",
+    "end_time": "2026-06-09 21:57:57",
+    "execution_time": 6.02,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "4f7b982d-26de-477f-9fe6-3c03e067fa06",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 21:59:20",
+    "end_time": "2026-06-09 21:59:28",
+    "execution_time": 7.36,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "f719701f-7ab5-46f2-99c9-c985c6b67bc3",
+    "command": "加入腾讯会议，会议码871113816",
+    "start_time": "2026-06-09 21:59:36",
+    "end_time": "2026-06-09 21:59:42",
+    "execution_time": 6.1,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "3748719c-c704-4634-ac5c-2c4dbbe7293c",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 22:05:59",
+    "end_time": "2026-06-09 22:06:06",
+    "execution_time": 7.47,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "b90a6906-edc0-4e47-a61f-bc22e3205be2",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 22:06:53",
+    "end_time": "2026-06-09 22:07:01",
+    "execution_time": 7.29,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "10dcdb80-1340-40f7-867f-162da83c168d",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 22:41:28",
+    "end_time": "2026-06-09 22:41:36",
+    "execution_time": 7.26,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "df230baa-f5ca-4340-a412-320bdc219c07",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 22:50:22",
+    "end_time": "2026-06-09 22:50:30",
+    "execution_time": 7.47,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "4e7f59a1-2aa9-45f4-a291-b98e75d28cd3",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 22:55:01",
+    "end_time": "2026-06-09 22:55:08",
+    "execution_time": 7.27,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "3d6b773d-0789-47fa-a2d2-52e4c81712f6",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 23:07:08",
+    "end_time": "2026-06-09 23:07:15",
+    "execution_time": 7.37,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "b3ba032c-c515-4d01-9d09-5113e9da1084",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 23:21:35",
+    "end_time": "2026-06-09 23:21:43",
+    "execution_time": 7.24,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "78652806-f6cf-432b-a190-f89fc1117594",
+    "command": "加入腾讯会议，会议码871113816",
+    "start_time": "2026-06-09 23:32:28",
+    "end_time": "2026-06-09 23:32:34",
+    "execution_time": 6.13,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "f65ab6e2-7499-4cb1-bd6a-eea028ed9d5d",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 23:33:33",
+    "end_time": "2026-06-09 23:33:40",
+    "execution_time": 7.26,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "d9a91861-3287-420c-8160-fd8c8919ff27",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-09 23:34:36",
+    "end_time": "2026-06-09 23:34:43",
+    "execution_time": 7.02,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "05af2179-26e4-42ba-b337-df6cf25ae2ed",
+    "command": "创建一个腾讯会议",
+    "start_time": "2026-06-10 11:59:21",
+    "end_time": "2026-06-10 11:59:27",
+    "execution_time": 6.51,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "b18ba0f5-85ee-4caf-9ffa-2c1496063220",
+    "command": "search test",
+    "start_time": "2026-06-10 12:19:08",
+    "end_time": "2026-06-10 12:19:14",
+    "execution_time": 6.0,
+    "status": "failed",
+    "error_message": "无法识别指令: search test"
+  },
+  {
+    "task_id": "f47ca631-f89d-4d72-bec2-7e973cb81d76",
+    "command": "搜索哪吒2并播放相关视频",
+    "start_time": "2026-06-10 12:21:01",
+    "end_time": "2026-06-10 12:21:08",
+    "execution_time": 7.45,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "bbe66294-608a-49fa-8f99-a7a8314e0773",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-10 12:30:36",
+    "end_time": "2026-06-10 12:30:44",
+    "execution_time": 7.22,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "b0a61533-5783-4565-ae0c-1e76ec62f1ec",
+    "command": "创建一个腾讯会议",
+    "start_time": "2026-06-10 12:30:58",
+    "end_time": "2026-06-10 12:31:04",
+    "execution_time": 6.02,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "b99938fd-4b30-4eff-a36d-25f0b685a04f",
+    "command": "搜索寻秦记并播放相关视频",
+    "start_time": "2026-06-10 12:35:53",
+    "end_time": "2026-06-10 12:36:01",
+    "execution_time": 7.29,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "92bfaa9e-eeb4-4398-840b-e6408eb996e7",
+    "command": "创建一个腾讯会议",
+    "start_time": "2026-06-11 01:17:21",
+    "end_time": "2026-06-11 01:17:27",
+    "execution_time": 6.43,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "41e4e7f5-c6ca-4101-a656-a3b449ac75d2",
+    "command": "搜索寻秦记并播放相关视频",
+    "start_time": "2026-06-11 01:18:01",
+    "end_time": "2026-06-11 01:18:07",
+    "execution_time": 6.76,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "3947153b-f159-4c8f-a36e-0ec12ca6b935",
+    "command": "加入腾讯会议，会议码373499754",
+    "start_time": "2026-06-11 01:19:19",
+    "end_time": "2026-06-11 01:19:25",
+    "execution_time": 6.08,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "cf4113c4-b3b4-41d3-b5fb-5e754aa173b4",
+    "command": "加入腾讯会议，会议码373499754",
+    "start_time": "2026-06-11 01:56:06",
+    "end_time": "2026-06-11 01:56:12",
+    "execution_time": 6.16,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "6d9f4030-9eff-41f9-b331-85a20369c83b",
+    "command": "创建一个腾讯会议",
+    "start_time": "2026-06-11 01:56:33",
+    "end_time": "2026-06-11 01:56:39",
+    "execution_time": 6.02,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "630718b0-092b-484b-8d3d-221d64059a4a",
+    "command": "创建一个腾讯会议",
+    "start_time": "2026-06-11 01:57:09",
+    "end_time": "2026-06-11 01:57:15",
+    "execution_time": 6.02,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "eeb85802-0183-41a4-812e-600ade1d76f0",
+    "command": "搜索寻秦记并播放相关视频",
+    "start_time": "2026-06-11 01:57:37",
+    "end_time": "2026-06-11 01:57:44",
+    "execution_time": 7.02,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "dee9f337-ce25-4ec9-a2bf-70e64bbe8a1e",
+    "command": "创建一个腾讯会议",
+    "start_time": "2026-06-11 02:56:33",
+    "end_time": "2026-06-11 02:56:39",
+    "execution_time": 6.03,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "61ddae0a-c135-4e1f-8ea0-a4a2d02b5de0",
+    "command": "创建一个腾讯会议",
+    "start_time": "2026-06-11 03:01:07",
+    "end_time": "2026-06-11 03:01:13",
+    "execution_time": 6.02,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "df6cf500-d815-49bd-9d90-7bc25c0ea803",
+    "command": "加入腾讯会议，会议码373499754",
+    "start_time": "2026-06-11 03:01:31",
+    "end_time": "2026-06-11 03:01:38",
+    "execution_time": 6.16,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "ada8c744-dd13-4ea1-a9fb-0a03d01bc4d2",
+    "command": "搜索寻秦记并播放相关视频",
+    "start_time": "2026-06-11 03:02:05",
+    "end_time": "2026-06-11 03:02:13",
+    "execution_time": 7.17,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "e47d239a-6337-403c-aa05-43859919bc9f",
+    "command": "你好",
+    "start_time": "2026-06-11 03:10:53",
+    "end_time": "2026-06-11 03:10:59",
+    "execution_time": 6.0,
+    "status": "failed",
+    "error_message": "无法识别指令: 你好"
+  },
+  {
+    "task_id": "7573bc27-d613-47d1-87cc-d9e81486b772",
+    "command": "加入腾讯会议，会议码373499754",
+    "start_time": "2026-06-11 03:28:20",
+    "end_time": "2026-06-11 03:28:26",
+    "execution_time": 6.13,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "77c0c159-1ecd-4a07-886a-1ed19e4b49d4",
+    "command": "创建一个腾讯会议",
+    "start_time": "2026-06-11 12:24:50",
+    "end_time": "2026-06-11 12:24:56",
+    "execution_time": 6.2,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "01f62e24-80e5-46f3-b3f8-d263b0737182",
+    "command": "加入腾讯会议，会议码373499754",
+    "start_time": "2026-06-11 12:25:25",
+    "end_time": "2026-06-11 12:25:31",
+    "execution_time": 6.14,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "319ccc25-5153-4bb4-9522-ab68f58bc1fa",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-11 12:25:48",
+    "end_time": "2026-06-11 12:25:55",
+    "execution_time": 6.9,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "d890851a-ec46-4c74-a46e-63d90e082ed0",
+    "command": "搜索寻梦环游记并播放相关视频",
+    "start_time": "2026-06-11 12:53:16",
+    "end_time": "2026-06-11 12:53:23",
+    "execution_time": 6.95,
+    "status": "success",
+    "error_message": null
+  },
+  {
+    "task_id": "d5ebeb7c-7553-4007-b48d-408e5f3b46af",
+    "command": "搜索寻梦环游记并播放",
+    "start_time": "2026-06-11 12:53:41",
+    "end_time": "2026-06-11 12:53:47",
+    "execution_time": 6.01,
+    "status": "failed",
+    "error_message": "无法识别指令: 搜索寻梦环游记并播放"
+  },
+  {
+    "task_id": "d5a25692-894b-4f2f-8abe-dd1e0eac6aa0",
+    "command": "创建一个腾讯会议",
+    "start_time": "2026-06-11 12:57:02",
+    "end_time": "2026-06-11 12:57:08",
+    "execution_time": 6.0,
+    "status": "failed",
+    "error_message": "腾讯会议未安装"
+  },
+  {
+    "task_id": "b576f161-3b02-4548-ba8a-53dae7a06888",
+    "command": "搜索寻梦环游记",
+    "start_time": "2026-06-11 20:52:09",
+    "end_time": "2026-06-11 20:52:15",
+    "execution_time": 6.0,
+    "status": "failed",
+    "error_message": "你是要搜索某个视频吗？请输入标准指令。<br>标准指令样例：<b>搜索</b> <span style=\"color:var(--muted)\">流浪地球</span><b>并播放相关视频</b>"
+  },
+  {
+    "task_id": "6e071cde-d6a6-43a7-84e0-c9c36b734f0e",
+    "command": "搜索寻梦环游记",
+    "start_time": "2026-06-11 20:52:24",
+    "end_time": "2026-06-11 20:52:30",
+    "execution_time": 6.01,
+    "status": "failed",
+    "error_message": "你是要搜索某个视频吗？请输入标准指令。<br>标准指令样例：<b>搜索</b> <span style=\"color:var(--muted)\">流浪地球</span><b>并播放相关视频</b>"
+  },
+  {
+    "task_id": "0d5f5e46-4a7c-4683-91a7-504ae9810cef",
+    "command": "搜索寻梦环游记",
+    "start_time": "2026-06-11 21:08:45",
+    "end_time": "2026-06-11 21:08:51",
+    "execution_time": 6.0,
+    "status": "failed",
+    "error_message": "你是要搜索某个视频吗？请输入标准指令。<br>标准指令样例：<b>搜索</b> <span style=\"color:var(--muted)\">流浪地球</span><b>并播放相关视频</b>"
+  },
+  {
+    "task_id": "46678e29-ce32-4300-ab5d-56f4bf4365e7",
+    "command": "创建一个腾讯会议",
+    "start_time": "2026-06-11 21:09:15",
+    "end_time": "2026-06-11 21:09:21",
+    "execution_time": 6.0,
+    "status": "failed",
+    "error_message": "腾讯会议未安装"
+  }
+]
