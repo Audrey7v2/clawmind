@@ -8,9 +8,9 @@
 
 ## 演示视频
 
-<video controls src="https://raw.githubusercontent.com/Audrey7v2/clawmind/master/docs/clawmind-demo.mp4"></video>
+[![龙虾脑演示视频封面](docs/clawmind-demo.jpg)](docs/clawmind-demo.mp4)
 
-[打开演示视频](https://raw.githubusercontent.com/Audrey7v2/clawmind/master/docs/clawmind-demo.mp4)
+[打开演示视频](docs/clawmind-demo.mp4)
 
 ## 技术栈
 
