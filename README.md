@@ -6,6 +6,12 @@
 
 龙虾脑是一个轻量级的 Web 应用，用户通过前端输入自然语言指令，后端 Agent 自动识别指令类型并执行对应的桌面自动化操作。当前支持 **B站视频搜索播放** 和 **腾讯会议管理** 两类指令。
 
+## 演示视频
+
+<video controls src="https://raw.githubusercontent.com/Audrey7v2/clawmind/master/docs/clawmind-demo.mp4"></video>
+
+[打开演示视频](https://raw.githubusercontent.com/Audrey7v2/clawmind/master/docs/clawmind-demo.mp4)
+
 ## 技术栈
 
 | 类别 | 技术 |
